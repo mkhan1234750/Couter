@@ -1,0 +1,42 @@
+h3 {
+    color: white;
+}
+p {
+    color: white;
+}
+h1 {
+    color: white;
+}
+label {
+    color: white;
+}
+
+body {
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+#countLabel {
+    display: block;
+    text-align: center;
+    font-size: 10EM;
+    font-family: font-family: "Gill Sans", sans-serif;
+}
+
+#btnContainer {
+    text-align: center;   
+}
+
+.buttons {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: black;
+    background-color: rgb(94, 97, 95);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25;
+}
+.buttons:hover{
+    background-color: rgb(80, 91, 87);
+}
